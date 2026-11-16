@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="fi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Joulukalenteri, joka avaa uuden luukun jokaiselle joulukuun päivälle."
+    />
+    <title>Joulukalenteri</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <p class="eyebrow">Joulukuu</p>
+      <h1>Joulukalenteri</h1>
+      <p>Avaa päivän luukku ja löydä pieni jouluyllätys.</p>
+    </header>
+
+    <main class="calendar" aria-labelledby="calendar-title">
+      <h2 id="calendar-title">Luukut</h2>
+      <div class="calendar-grid" aria-label="Joulukalenterin luukut">
+        <button class="door" type="button" data-day="1">1</button>
+        <button class="door" type="button" data-day="2">2</button>
+        <button class="door" type="button" data-day="3">3</button>
+        <button class="door" type="button" data-day="4">4</button>
+        <button class="door" type="button" data-day="5">5</button>
+        <button class="door" type="button" data-day="6">6</button>
+        <button class="door" type="button" data-day="7">7</button>
+        <button class="door" type="button" data-day="8">8</button>
+        <button class="door" type="button" data-day="9">9</button>
+        <button class="door" type="button" data-day="10">10</button>
+        <button class="door" type="button" data-day="11">11</button>
+        <button class="door" type="button" data-day="12">12</button>
+        <button class="door" type="button" data-day="13">13</button>
+        <button class="door" type="button" data-day="14">14</button>
+        <button class="door" type="button" data-day="15">15</button>
+        <button class="door" type="button" data-day="16">16</button>
+        <button class="door" type="button" data-day="17">17</button>
+        <button class="door" type="button" data-day="18">18</button>
+        <button class="door" type="button" data-day="19">19</button>
+        <button class="door" type="button" data-day="20">20</button>
+        <button class="door" type="button" data-day="21">21</button>
+        <button class="door" type="button" data-day="22">22</button>
+        <button class="door" type="button" data-day="23">23</button>
+        <button class="door" type="button" data-day="24">24</button>
+      </div>
+      <p class="message" aria-live="polite">Valitse luukku aloittaaksesi.</p>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2024 Joulukalenteri-tiimi</p>
+    </footer>
+  </body>
+</html>
