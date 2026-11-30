@@ -5,4 +5,5 @@ https://prod.liveshare.vsengsaas.visualstudio.com/join?DF487FB0EF9E9FFE83BB573A0
 
 Niklas - JavaScript,
 Juuso - HTML ja CSS,
-Veeti & Neta - Kuvat grafiikka look&feel ymsjne
+Veeti - grafiikka look&feel ymsjne
+Neta - kuvat (?)
