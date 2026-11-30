@@ -1,4 +1,4 @@
 # SOF001IT1A-3100-Joulukalenteri
 Joulukalenteri-tiimityö - Veeti, Niklas, Juuso, Neta
 
-https://prod.liveshare.vsengsaas.visualstudio.com/join?6F99B984E9C989F7003C0A90B34FD34C34CE
+https://prod.liveshare.vsengsaas.visualstudio.com/join?DF487FB0EF9E9FFE83BB573A003255E9A026
