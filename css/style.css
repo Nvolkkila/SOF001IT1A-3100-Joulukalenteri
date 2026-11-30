@@ -1,0 +1,144 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #10382d;
+  color: #fffaf0;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  width: calc(100% - 32px);
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 48px 0 64px;
+}
+
+.intro {
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #f2c56b;
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-family:;
+}
+
+h1 {
+  margin: 0;
+  font-size: 42px;
+}
+
+.calendar-message {
+  min-height: 24px;
+  margin: 12px 0 18px;
+  font-size: 17px;
+  line-height: 24px;
+}
+
+button {
+  font: inherit;
+}
+
+.test-button {
+  border: 0;
+  border-radius: 6px;
+  padding: 11px 18px;
+  background: #f2c56b;
+  color: #17372d;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.test-button:hover {
+  background: #ffda8b;
+}
+
+.test-button:focus-visible,
+.calendar-door:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+.calendar {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  aspect-ratio: 1 / 1;
+  margin: 32px auto 0;
+  overflow: hidden;
+  border: 8px solid #fffaf0;
+  border-radius: 12px;
+  background: #fffaf0;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.3);
+}
+
+.calendar-background,
+.calendar-grid {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.calendar-background {
+  object-fit: cover;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+}
+
+.calendar-door {
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  border: 2px solid transparent;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.calendar-door:hover:not(:disabled) {
+  border-color: rgba(255, 255, 255, 0.8);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.calendar-door:disabled {
+  cursor: not-allowed;
+}
+
+.calendar-door.opened {
+  border-color: #fffaf0;
+}
+
+.door-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 600px) {
+  main {
+    padding-top: 32px;
+  }
+
+  h1 {
+    font-size: 34px;
+  }
+
+  .calendar {
+    margin-top: 24px;
+    border-width: 5px;
+    border-radius: 8px;
+  }
+}
