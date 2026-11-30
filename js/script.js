@@ -56,9 +56,9 @@ document.getElementById("testModeButton").onclick = function () {
     testMode = !testMode;
 
     if (testMode) {
-        document.getElementById("testModeButton").textContent = "Poista testitila";
+        document.getElementById("testModeButton").textContent = "Poistu testitilasta";
     } else {
-        document.getElementById("testModeButton").textContent = "Avaa testitila";
+        document.getElementById("testModeButton").textContent = "Testitila";
     }
 
     updateCalendar();
