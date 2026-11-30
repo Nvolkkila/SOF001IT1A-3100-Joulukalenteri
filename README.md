@@ -1,4 +1,8 @@
 # SOF001IT1A-3100-Joulukalenteri
 Joulukalenteri-tiimityö - Veeti, Niklas, Juuso, Neta
 
-http://127.0.0.1:5500/index.html
+https://prod.liveshare.vsengsaas.visualstudio.com/join?DF487FB0EF9E9FFE83BB573A003255E9A026
+
+Niklas - JavaScript,
+Juuso - HTML ja CSS,
+Veeti & Neta - Kuvat grafiikka look&feel ymsjne
