@@ -1,3 +1,31 @@
+let images = [
+    "https://placehold.co/600x400",
+    "https://placehold.co/600x400",
+    "https://placehold.co/600x400",
+    "https://placehold.co/600x400",
+    "https://placehold.co/600x400",
+    "https://placehold.co/600x400",
+    "https://placehold.co/600x400",
+    "https://placehold.co/600x400",
+    "https://placehold.co/600x400",
+    "https://placehold.co/600x400",
+    "https://placehold.co/600x400",
+    "https://placehold.co/600x400",
+    "https://placehold.co/600x400",
+    "https://placehold.co/600x400",
+    "https://placehold.co/600x400",
+    "https://placehold.co/600x400",
+    "https://placehold.co/600x400",
+    "https://placehold.co/600x400",
+    "https://placehold.co/600x400",
+    "https://placehold.co/600x400",
+    "https://placehold.co/600x400",
+    "https://placehold.co/600x400",
+    "https://placehold.co/600x400",
+    "https://placehold.co/600x400",
+    "https://placehold.co/600x400"
+];
+
 let testMode = false;
 
 function updateCalendar() {
@@ -43,7 +71,7 @@ for (let day = 1; day <= 25; day++) {
 
         let image = document.createElement("img");
         image.className = "door-image";
-        image.src = "https://placehold.co/600x400";
+        image.src = images[day - 1];
         door.appendChild(image);
         door.classList.add("opened");
     };
